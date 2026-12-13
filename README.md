@@ -587,6 +587,7 @@ A curated list of related resources for 3d human reconstruction. Your contributi
 ##### •DDH-QA  [arxiv](https://arxiv.org/pdf/2212.12734v1.pdf)
 ##### •H3WB: Human3.6M 3D WholeBody Dataset and Benchmark  [github](https://github.com/wholebody3d/wholebody3d)
 ##### •LightStage  [homepage](https://chingswy.github.io/Dataset-Demo/)
+##### • HSRD-100: 100 photogrammetry scans of 10 real people (10 poses each), with OBJ meshes in 4 LODs, 16K textures, source photos, RealityCapture data and metadata, CC BY 4.0  [huggingface](https://huggingface.co/datasets/digitalrealitylab/HSRD-100)
 ### whole body
 ##### •Motion-X  [homepage](https://motion-x-dataset.github.io/)
 ### foot
